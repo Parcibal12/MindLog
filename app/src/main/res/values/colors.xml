@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta Principal (Teal/Menta) -->
+    <color name="primary_teal">#0D9488</color> <!-- Botones y acentos -->
+    <color name="teal_light">#F0FDFA</color>    <!-- Fondos suaves menta -->
+    <color name="teal_100">#CCFBF1</color>      <!-- Chips/Tags menta -->
+    <color name="teal_700">#0F766E</color>      <!-- Texto oscuro menta -->
+
+    <!-- Fondos y Textos (Slate/Pizarra) -->
+    <color name="background_app">#F8FAFC</color> <!-- Fondo general gris azulado muy claro -->
+    <color name="text_title">#1E293B</color>     <!-- Títulos oscuros -->
+    <color name="text_body">#64748B</color>      <!-- Textos secundarios -->
+    <color name="divider">#F1F5F9</color>        <!-- Líneas divisorias -->
+
+    <!-- Emociones (Semántica) -->
+    <color name="emotion_orange_bg">#FFF7ED</color>
+    <color name="emotion_orange_text">#EA580C</color>
+
+    <color name="emotion_blue_bg">#EFF6FF</color>
+    <color name="emotion_blue_text">#2563EB</color>
+</resources>
